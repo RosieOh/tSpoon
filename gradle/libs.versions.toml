@@ -2,7 +2,7 @@
 # 여기에는 BOM 밖에 있는 것과 플랫폼 버전만 둔다.
 [versions]
 java = "25"
-spring-boot = "4.0.9"
+spring-boot = "4.0.10"
 # Spring Cloud 2026.0(Boot 4.1 대응)은 아직 RC 단계이므로 Boot 4.0.x + 2025.1.x(Oakwood) 조합을 사용한다.
 spring-cloud = "2025.1.4"
 spring-dependency-management = "1.1.7"
@@ -12,9 +12,9 @@ springdoc = "3.0.3"
 # Boot 4.0.9 가 관리하는 OpenTelemetry SDK(1.55.0)에 맞춘 계측 라이브러리 버전
 opentelemetry-instrumentation = "2.21.0-alpha"
 # 이벤트 계약(JSON Schema) 검증 — 3.x 는 Jackson 3(tools.jackson) 기반
-json-schema-validator = "3.0.8"
+json-schema-validator = "3.0.9"
 # 파일 업로드(file-service)의 S3 호환 저장소 접근 — Presigned URL
-aws-sdk = "2.55.14"
+aws-sdk = "2.59.9"
 
 [libraries]
 spring-boot-gradle-plugin = { module = "org.springframework.boot:spring-boot-gradle-plugin", version.ref = "spring-boot" }
